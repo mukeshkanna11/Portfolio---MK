@@ -10,16 +10,26 @@ import {
 const certifications = [
   {
     title: "Full Stack MERN Development",
-    provider: "Professional Certification",
+    provider: "GUVI",
     year: "2024",
     icon: BadgeCheck,
     color: "from-cyan-500 to-blue-600",
     description:
       "Built production-ready MERN applications using React, Node.js, Express and MongoDB.",
   },
+
+  {
+  title: "Accenture Digital Skills",
+  provider: "Accenture",
+  year: "2023",
+  icon: Award,
+  color: "from-blue-600 to-indigo-600",
+  description:
+    "Completed the Accenture Digital Skills program, Agile methodologies, and modern workplace practices.",
+},
   {
     title: "UI / UX Design",
-    provider: "Professional Training",
+    provider: "Leadpro",
     year: "2023",
     icon: GraduationCap,
     color: "from-violet-500 to-fuchsia-600",
@@ -28,7 +38,7 @@ const certifications = [
   },
   {
     title: "JavaScript & Modern Web",
-    provider: "Professional Certification",
+    provider: "GUVI",
     year: "2023",
     icon: ShieldCheck,
     color: "from-emerald-500 to-teal-600",
@@ -67,16 +77,18 @@ export default function Certifications() {
             Learning Never Stops
           </h2>
 
-          <p className="max-w-3xl mx-auto mt-5 leading-8 text-slate-400">
-            Continuous learning is an important part of my engineering journey.
-            These certifications strengthened my skills in full-stack
-            development, UI engineering, and modern JavaScript ecosystems.
-          </p>
+         <p className="max-w-3xl mx-auto mt-6 text-lg leading-8 text-center text-slate-400">
+  I continuously enhance my expertise through professional certifications,
+  hands-on enterprise projects and continuous learning in Full Stack
+  Development, AI integration, Cloud deployment, Software Architecture and
+  scalable SaaS application development to stay aligned with modern industry
+  standards.
+</p>
         </motion.div>
 
         {/* Cards */}
 
-        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-8 sm:grid-cols-2 xl:grid-cols-4">
           {certifications.map((item, index) => {
             const Icon = item.icon;
 
@@ -93,7 +105,7 @@ export default function Certifications() {
                 whileHover={{
                   y: -8,
                 }}
-                className="relative p-8 overflow-hidden border group rounded-3xl border-white/10 bg-white/5 backdrop-blur-xl"
+                className="relative flex flex-col h-full p-8 overflow-hidden transition-all duration-500 border group rounded-3xl border-white/10 bg-white/5 backdrop-blur-xl hover:-translate-y-2 hover:border-cyan-400/40"
               >
                 <div
                   className={`absolute inset-x-0 top-0 h-1 bg-gradient-to-r ${item.color}`}
@@ -109,11 +121,11 @@ export default function Certifications() {
                   {item.title}
                 </h3>
 
-                <p className="mt-3 leading-7 text-slate-400">
-                  {item.description}
-                </p>
+                <p className="flex-1 mt-4 leading-7 text-slate-400">
+  {item.description}
+</p>
 
-                <div className="flex items-center justify-between pt-6 mt-8 border-t border-white/10">
+<div className="flex items-center justify-between pt-6 mt-8 border-t border-white/10">
                   <div>
                     <p className="text-sm text-slate-500">Provider</p>
                     <p className="font-semibold text-white">

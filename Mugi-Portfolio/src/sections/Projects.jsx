@@ -43,7 +43,7 @@ tech:[
 "Claude AI",
 "Analytics"
 ],
-github:"#",
+github:"https://github.com/mukeshkanna11/Todo-App-Expense-Calculator-",
 demo:"#"
 },
 
@@ -103,71 +103,84 @@ blur-[160px]
 
 
 
-{/* Header */}
+{/* ========================= HEADER ========================= */}
 
 <motion.div
-
-initial={{
-opacity:0,
-y:30
-}}
-
-whileInView={{
-opacity:1,
-y:0
-}}
-
-viewport={{
-once:true
-}}
-
-className="max-w-4xl mx-auto text-center "
-
+  initial={{ opacity: 0, y: 40 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.6 }}
+  viewport={{ once: true }}
+  className="max-w-5xl mx-auto mb-20 text-center"
 >
 
+  {/* Badge */}
 
-<div
-className="inline-flex items-center gap-2 px-5 py-2 border rounded-full border-cyan-400/20 bg-cyan-500/10 text-cyan-400"
->
+  <div className="inline-flex items-center gap-3 px-6 py-3 border rounded-full border-cyan-400/20 bg-gradient-to-r from-cyan-500/10 via-indigo-500/10 to-purple-500/10 backdrop-blur-xl">
 
-<Sparkles size={16}/>
+    <Sparkles size={18} className="text-cyan-400" />
 
-Featured Work
+    <span className="text-sm font-semibold tracking-wider uppercase text-cyan-300">
+      Enterprise Projects • SaaS Products • AI Solutions
+    </span>
 
-</div>
+  </div>
 
+  {/* Heading */}
 
+  <h2 className="mt-8 text-5xl font-black leading-tight text-white lg:text-7xl">
 
-<h2
-className="mt-6 text-5xl font-black text-white lg:text-6xl"
->
+    Engineering
 
-Projects &
-<span
-className="text-transparent bg-gradient-to-r from-cyan-400 via-indigo-400 to-purple-500 bg-clip-text"
->
+    <br />
 
- Case Studies
+    <span className="text-transparent bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-500 bg-clip-text">
 
-</span>
+      Enterprise Software
 
-</h2>
+    </span>
 
+  </h2>
 
+  {/* Description */}
 
-<p
-className="mt-6 text-lg leading-8 text-slate-400"
->
+  <p className="max-w-4xl mx-auto mt-8 text-lg leading-9 text-slate-400">
 
-Real-world enterprise applications, SaaS platforms
-and AI-powered solutions built with modern technologies.
+    A collection of enterprise-grade applications, AI-powered SaaS platforms,
+    CRM & ERP systems, business automation solutions and scalable full-stack
+    products developed using the MERN Stack, modern cloud technologies and
+    industry-standard software engineering practices.
 
-</p>
+  </p>
 
+  {/* Highlight Pills */}
+
+  <div className="flex flex-wrap justify-center gap-3 mt-10">
+
+    {[
+      "CRM Platform",
+      "ERP System",
+      "Growth Suite SaaS",
+      "Revenue Forecasting",
+      "AI Integration",
+      "Business Automation",
+      "REST APIs",
+      "MongoDB",
+      "React.js",
+      "Node.js",
+    ].map((item) => (
+
+      <span
+        key={item}
+        className="px-4 py-2 text-sm font-medium border rounded-full border-cyan-400/20 bg-cyan-500/10 text-cyan-300"
+      >
+        {item}
+      </span>
+
+    ))}
+
+  </div>
 
 </motion.div>
-
-
 
 
 
