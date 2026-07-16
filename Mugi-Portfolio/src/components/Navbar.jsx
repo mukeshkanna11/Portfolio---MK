@@ -213,7 +213,7 @@ Contact
 
 <a
 
-href="/resume.pdf"
+href="/images/Mukesh_MERN_Stack_Resume.pdf"
 
 download
 

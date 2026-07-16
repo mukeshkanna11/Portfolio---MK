@@ -9,6 +9,7 @@ import {
 import {
   FaGithub,
   FaLinkedin,
+  FaInstagram
 } from "react-icons/fa";
 
 export default function Contact() {
@@ -61,42 +62,51 @@ export default function Contact() {
             <InfoCard
               icon={<Mail size={22} />}
               title="Email"
-              value="yourmail@example.com"
+              value="mukeshkanna1066@gmail.com"
             />
 
             <InfoCard
               icon={<Phone size={22} />}
               title="Phone"
-              value="+91 XXXXX XXXXX"
+              value="+91 8220757046"
             />
 
             <InfoCard
               icon={<MapPin size={22} />}
               title="Location"
-              value="Tamil Nadu, India"
+              value="Coimbatore, Tamil Nadu."
             />
 
-            <div className="flex gap-5 pt-6">
+           <div className="flex gap-5 pt-6">
 
-              <a
-                href="https://github.com/"
-                target="_blank"
-                rel="noreferrer"
-                className="flex items-center justify-center transition border w-14 h-14 rounded-xl border-white/10 bg-white/5 hover:bg-indigo-600"
-              >
-                <FaGithub size={22} />
-              </a>
+  <a
+    href="https://github.com/mukeshkanna11"
+    target="_blank"
+    rel="noreferrer"
+    className="flex items-center justify-center transition-all duration-300 border w-14 h-14 rounded-xl border-white/10 bg-white/5 hover:bg-slate-800 hover:scale-110"
+  >
+    <FaGithub size={22} />
+  </a>
 
-              <a
-                href="https://linkedin.com/"
-                target="_blank"
-                rel="noreferrer"
-                className="flex items-center justify-center transition border w-14 h-14 rounded-xl border-white/10 bg-white/5 hover:bg-blue-600"
-              >
-                <FaLinkedin size={22} />
-              </a>
+  <a
+    href="https://www.linkedin.com/in/mukeshkanna112/"
+    target="_blank"
+    rel="noreferrer"
+    className="flex items-center justify-center transition-all duration-300 border w-14 h-14 rounded-xl border-white/10 bg-white/5 hover:bg-blue-600 hover:scale-110"
+  >
+    <FaLinkedin size={22} />
+  </a>
 
-            </div>
+  <a
+    href="https://www.instagram.com/sde.diaries_?igsh=MW9vbnY2NGVvOXBjMw=="
+    target="_blank"
+    rel="noreferrer"
+    className="flex items-center justify-center transition-all duration-300 border w-14 h-14 rounded-xl border-white/10 bg-white/5 hover:bg-gradient-to-r hover:from-pink-500 hover:via-red-500 hover:to-yellow-500 hover:scale-110"
+  >
+    <FaInstagram size={22} />
+  </a>
+
+</div>
 
           </motion.div>
 

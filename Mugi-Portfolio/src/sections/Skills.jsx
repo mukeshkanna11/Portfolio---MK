@@ -9,71 +9,139 @@ import {
   Layers3,
   GitBranch,
 } from "lucide-react";
+import {
+  FolderGit2,
+  BriefcaseBusiness,
+  LayoutDashboard,
+  Award,
+} from "lucide-react";
+
+const stats = [
+  {
+    icon: FolderGit2,
+    value: "20+",
+    label: "Projects Delivered",
+    color: "from-cyan-500 to-blue-600",
+  },
+  {
+    icon: BriefcaseBusiness,
+    value: "3+",
+    label: "Years Experience",
+    color: "from-indigo-500 to-violet-600",
+  },
+  {
+    icon: LayoutDashboard,
+    value: "15+",
+    label: "Enterprise Modules",
+    color: "from-emerald-500 to-teal-600",
+  },
+  {
+    icon: Award,
+    value: "100%",
+    label: "Commitment to Quality",
+    color: "from-orange-500 to-red-500",
+  },
+];
 
 const skillGroups = [
+
+  {
+  title: "AI & Developer Productivity",
+  icon: Cpu,
+  color: "from-violet-500 to-fuchsia-600",
+  skills: [
+    { name: "Claude AI", level: 92 },
+    { name: "GitHub Copilot / Render AI", level: 88 },
+    { name: "AI Prompt Engineering", level: 90 },
+    { name: "AI Workflow Automation", level: 85 },
+  ],
+},
   {
     title: "Frontend Development",
     icon: Code2,
     color: "from-cyan-500 to-blue-600",
     skills: [
-      { name: "React.js", level: 95 },
-      { name: "JavaScript (ES6+)", level: 92 },
-      { name: "Tailwind CSS", level: 95 },
-      { name: "HTML5 / CSS3", level: 98 },
-    ],
+  { name: "React.js", level: 95 },
+  { name: "JavaScript (ES6+)", level: 92 },
+  { name: "Tailwind CSS", level: 95 },
+  { name: "Redux Toolkit", level: 88 },
+  { name: "Context API", level: 90 },
+  { name: "Responsive UI", level: 98 },
+]
   },
   {
     title: "Backend Development",
     icon: Server,
     color: "from-indigo-500 to-violet-600",
     skills: [
-      { name: "Node.js", level: 92 },
-      { name: "Express.js", level: 90 },
-      { name: "REST API", level: 94 },
-      { name: "JWT Authentication", level: 88 },
-    ],
+  { name: "Node.js", level: 92 },
+  { name: "Express.js", level: 91 },
+  { name: "REST API", level: 95 },
+  { name: "JWT Authentication", level: 90 },
+  { name: "OAuth", level: 84 },
+  { name: "API Integration", level: 92 },
+]
   },
   {
     title: "Database",
     icon: Database,
     color: "from-emerald-500 to-teal-600",
     skills: [
-      { name: "MongoDB", level: 94 },
-      { name: "MySQL", level: 82 },
-      { name: "Mongoose", level: 90 },
-      { name: "Database Design", level: 86 },
-    ],
+  { name: "MongoDB", level: 94 },
+  { name: "Mongoose", level: 92 },
+  { name: "MySQL", level: 85 },
+  { name: "Database Design", level: 88 },
+]
   },
   {
     title: "Tools & DevOps",
     icon: Cloud,
     color: "from-orange-500 to-red-500",
     skills: [
-      { name: "Git & GitHub", level: 90 },
-      { name: "Postman", level: 90 },
-      { name: "Vercel", level: 85 },
-      { name: "Netlify", level: 86 },
-    ],
+  { name: "Git & GitHub", level: 92 },
+  { name: "Postman", level: 90 },
+  { name: "VS Code", level: 95 },
+  { name: "Vercel", level: 88 },
+  { name: "Netlify", level: 88 },
+]
   },
+  {
+  title: "UI / UX Design",
+  icon: Globe,
+  color: "from-pink-500 to-rose-600",
+  skills: [
+    { name: "Figma", level: 90 },
+    { name: "Wireframing", level: 88 },
+    { name: "Prototyping", level: 86 },
+    { name: "User Experience", level: 90 },
+  ],
+}
 ];
 
 const technologies = [
-  "React",
+  "React.js",
   "Node.js",
-  "Express",
+  "Express.js",
   "MongoDB",
   "JavaScript",
   "Tailwind CSS",
+  "Redux Toolkit",
+  "Context API",
   "REST API",
+  "JWT",
+  "OAuth",
   "Git",
   "GitHub",
-  "Vite",
-  "JWT",
-  "Framer Motion",
-  "VS Code",
+  "Claude AI",
+  "GitHub Copilot",
+  "Render AI",
   "Postman",
-  "Responsive Design",
+  "Vercel",
+  "Netlify",
   "Figma",
+  "VS Code",
+  "Responsive Design",
+  "Framer Motion",
 ];
 
 export default function Skills() {
@@ -102,10 +170,12 @@ export default function Skills() {
             Skills & Technologies
           </h2>
 
-          <p className="max-w-3xl mx-auto mt-5 leading-8 text-slate-400">
-            I build modern, scalable and maintainable full-stack applications
-            using the MERN stack and contemporary frontend technologies.
-          </p>
+         <p className="max-w-3xl mx-auto mt-5 leading-8 text-slate-400">
+  Full Stack MERN Developer with expertise in React.js, Node.js, Express.js,
+  MongoDB, JavaScript (ES6+), Tailwind CSS, REST API development, JWT Authentication,
+  Git, GitHub, AI Integration, Enterprise CRM, ERP Systems, SaaS Applications,
+  Performance Optimization, Responsive UI Design and Modern Software Architecture.
+</p>
         </motion.div>
 
         <div className="grid gap-8 mt-20 lg:grid-cols-2">
@@ -194,12 +264,41 @@ export default function Skills() {
           </div>
         </div>
 
-        <div className="grid gap-6 mt-20 md:grid-cols-4">
-          <Stat icon={<Code2 />} value="15+" label="Projects" />
-          <Stat icon={<Server />} value="20+" label="REST APIs" />
-          <Stat icon={<Database />} value="5+" label="Enterprise Modules" />
-          <Stat icon={<GitBranch />} value="100%" label="Responsive UI" />
+        <div className="grid gap-6 mt-20 sm:grid-cols-2 xl:grid-cols-4">
+  {stats.map((item, index) => {
+    const Icon = item.icon;
+
+    return (
+      <motion.div
+        key={item.label}
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ delay: index * 0.15 }}
+        viewport={{ once: true }}
+        whileHover={{ y: -8 }}
+        className="relative p-8 overflow-hidden border rounded-3xl border-white/10 bg-white/5 backdrop-blur-xl group"
+      >
+        <div
+          className={`absolute inset-0 opacity-0 group-hover:opacity-100 transition bg-gradient-to-br ${item.color}/10`}
+        />
+
+        <div
+          className={`relative flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-r ${item.color}`}
+        >
+          <Icon className="text-white" size={30} />
         </div>
+
+        <h3 className="relative mt-6 text-5xl font-black text-white">
+          {item.value}
+        </h3>
+
+        <p className="relative mt-2 tracking-wide text-slate-400">
+          {item.label}
+        </p>
+      </motion.div>
+    );
+  })}
+</div>
       </div>
     </section>
   );

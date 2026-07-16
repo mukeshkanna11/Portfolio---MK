@@ -62,7 +62,7 @@ export default function Hero() {
             Hi, I'm
 
             <span className="block mt-3 text-transparent bg-gradient-to-r from-cyan-400 via-indigo-400 to-purple-500 bg-clip-text">
-              Mukeshkanna M
+              Mukeshkanna Murugan
             </span>
           </motion.h1>
 
@@ -85,7 +85,7 @@ uppercase
 text-cyan-400/90
 font-medium
 ">
-            Full Stack Engineer • SaaS Developer • AI Integration Engineer
+             • SaaS Developer • AI Integration Engineer • Agricultural Engineer
           </p>
                     {/* Summary */}
 
@@ -144,14 +144,14 @@ uppercase
 text-slate-500
 ">
 
-Current Company
+Expertise
 
 </p>
 
 
 <h4 className="mt-1 font-semibold text-white ">
 
-Ready Tech Solutions
+MERN Stack • AI • Cloud
 
 </h4>
 
@@ -200,7 +200,7 @@ Location
 
 <h4 className="mt-1 font-semibold text-white ">
 
-India
+Coimbatore
 
 </h4>
 
@@ -247,9 +247,9 @@ Email
 </p>
 
 
-<h4 className="mt-1 font-semibold text-white truncate ">
+<h4 className="mt-1 font-semibold text-white ">
 
-mukeshkanna1066@gmail.com
+@mk.freelanceweb
 
 </h4>
 
@@ -271,15 +271,14 @@ mukeshkanna1066@gmail.com
             className="flex flex-wrap items-center justify-center gap-5 mt-12 "
           >
 
-            <button
-              className="flex items-center gap-3 px-8 py-4 font-semibold transition duration-300 shadow-xl group rounded-2xl bg-gradient-to-r from-cyan-500 via-indigo-500 to-purple-600 hover:-translate-y-1 hover:shadow-cyan-500/40"
-            >
-              <Download size={18} />
-
-              Download Resume
-
-            </button>
-
+           <a
+  href="/images/Mukesh_MERN_Stack_Resume.pdf"
+  download
+  className="inline-flex items-center gap-3 px-8 py-4 font-semibold transition-all duration-300 rounded-2xl bg-gradient-to-r from-cyan-500 via-indigo-500 to-purple-600 hover:scale-105 hover:shadow-xl hover:shadow-cyan-500/30"
+>
+  <Download size={18} />
+  <span>Download Resume</span>
+</a>
             <a
               href="#projects"
               className="flex items-center gap-3 px-8 py-4 transition duration-300 border group rounded-2xl border-white/10 bg-white/5 backdrop-blur-xl hover:border-cyan-400 hover:bg-white/10"
@@ -311,7 +310,7 @@ mukeshkanna1066@gmail.com
           >
 
             <a
-              href="https://github.com/yourusername"
+              href="https://github.com/mukeshkanna11"
               target="_blank"
               rel="noreferrer"
               className="flex items-center justify-center transition border h-14 w-14 rounded-2xl border-white/10 bg-white/5 hover:-translate-y-1 hover:border-cyan-400 hover:bg-cyan-500/10"
@@ -320,7 +319,7 @@ mukeshkanna1066@gmail.com
             </a>
 
             <a
-              href="https://linkedin.com/in/yourprofile"
+              href="https://www.linkedin.com/in/mukeshkanna112/"
               target="_blank"
               rel="noreferrer"
               className="flex items-center justify-center transition border h-14 w-14 rounded-2xl border-white/10 bg-white/5 hover:-translate-y-1 hover:border-indigo-400 hover:bg-indigo-500/10"

@@ -15,16 +15,16 @@ export default function About(){
 
 const stats=[
 {
-number:"3+",
-label:"Years Experience"
+number:"2.5+ ",
+label:"Years of Professional Experience"
 },
 {
 number:"MERN",
 label:"Full Stack"
 },
 {
-number:"15+",
-label:"Projects"
+number:"20+",
+label:"Projects Delivered"
 },
 {
 number:"24/7",
@@ -122,13 +122,137 @@ blur-[180px]
     className="max-w-3xl mx-auto mt-6 text-lg leading-8 text-slate-400"
   >
 
-    I also work with AI technologies to enhance software solutions,
-integrating AI-powered assistants, automation workflows and
-intelligent business features into modern SaaS platforms.
+    I build scalable enterprise web applications, CRM & ERP platforms,
+and AI-powered SaaS solutions using the MERN stack. I enjoy creating
+clean architectures, intuitive user experiences and intelligent
+automation that solve real business problems.
 
   </p>
 
+<div
+  className="
+  mt-10
+  p-8
+  rounded-[2rem]
+  border
+  border-white/10
+  bg-gradient-to-br
+  from-white/5
+  via-white/5
+  to-cyan-500/5
+  backdrop-blur-2xl
+  hover:border-cyan-400/30
+  transition-all
+  duration-500
+  "
+>
 
+  {/* Header */}
+
+  <div className="flex items-center ">
+
+    <div
+      className="flex items-center justify-center w-16 h-16 border rounded-2xl bg-gradient-to-br from-cyan-500/20 to-indigo-500/20 border-cyan-400/20 shrink-0"
+    >
+      <span className="text-3xl">🎓</span>
+    </div>
+
+    <div className="flex-1">
+
+      <span
+        className="
+        inline-block
+        px-3
+        py-1
+        rounded-full
+        text-xs
+        font-semibold
+        tracking-[0.18em]
+        uppercase
+        bg-cyan-500/10
+        text-cyan-400
+        border
+        border-cyan-400/20
+        "
+      >
+        Academic Background
+      </span>
+
+      <h3 className="mt-4 text-3xl font-black text-white">
+        Bachelor of Engineering
+      </h3>
+
+      <p className="mt-2 text-lg font-medium text-cyan-400">
+        Agricultural Engineering
+      </p>
+
+    </div>
+
+  </div>
+
+
+
+  {/* Divider */}
+
+  <div className="h-px my-8 bg-gradient-to-r from-cyan-500/30 via-white/10 to-transparent" />
+
+
+
+  {/* Details */}
+
+  <div className="grid gap-6 md:grid-cols-2">
+
+    <div>
+
+      <p className="text-xs tracking-[0.2em] uppercase text-slate-500">
+        Institution
+      </p>
+
+      <h4 className="mt-2 text-lg font-semibold text-white">
+        Hindusthan College of Engineering and Technology
+      </h4>
+
+      <p className="mt-1 text-slate-400">
+        Coimbatore, Tamil Nadu
+      </p>
+
+    </div>
+
+
+
+    <div>
+
+      <p className="text-xs tracking-[0.2em] uppercase text-slate-500">
+        Duration
+      </p>
+
+      <h4 className="mt-2 text-lg font-semibold text-white">
+        2018 – 2022
+      </h4>
+
+      <p className="mt-1 text-slate-400">
+        Bachelor's Degree
+      </p>
+
+    </div>
+
+  </div>
+
+
+
+  {/* Description */}
+
+  <p className="mt-8 leading-8 text-slate-400">
+
+  Agricultural Engineering provided me with a strong foundation in engineering principles, analytical thinking
+  and practical problem-solving. 
+  Throughout my academic journey, I developed the ability to analyze complex challenges, optimize processes  
+  and approach every task with a structured and solution-oriented mindset. This educational background strengthened my discipline, 
+  adaptability and continuous learning, shaping the professional approach I bring to every project.
+
+  </p>
+
+</div>
 </motion.div>
 
 
@@ -222,7 +346,7 @@ Mukeshkanna M
 a MERN Stack Developer with
 
 <span className="font-bold text-white">
- 3+ years
+ 2.5+ years
 </span>
 
 of experience building modern web applications,
@@ -247,7 +371,7 @@ MongoDB, REST APIs and premium UI development.
 
 <h3 className="text-4xl font-black text-white ">
 
-3+
+2.5+
 
 </h3>
 
@@ -265,7 +389,7 @@ Years Experience
 
 <p className="max-w-xs text-slate-300">
 
-Building business focused applications with clean code and modern design.
+Delivering enterprise-grade CRM, ERP and AI-powered SaaS applications with scalable architecture and modern development practices.
 
 </p>
 

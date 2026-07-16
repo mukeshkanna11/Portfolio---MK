@@ -9,32 +9,35 @@ import {
 
 const experiences = [
   {
-    company: "Ready Tech Solutions",
-    role: "MERN Stack Developer",
-    duration: "Sep 2025 – Present",
-    type: "Full Time",
-    color: "from-indigo-600 to-cyan-500",
-    achievements: [
-      "Developed enterprise CRM and ERP SaaS modules using React, Node.js, Express and MongoDB.",
-      "Built responsive dashboards, client management, invoicing and inventory systems.",
-      "Designed reusable React components for scalable development.",
-      "Integrated secure REST APIs and authentication workflows.",
-      "Improved UI performance and user experience across business applications.",
-    ],
-  },
-  {
-    company: "Delta ITech Solutions",
-    role: "Full Stack Developer",
-    duration: "2023 – 2025",
-    type: "Full Time",
-    color: "from-purple-600 to-pink-500",
-    achievements: [
-      "Developed full-stack web applications using the MERN stack.",
-      "Created REST APIs and integrated MongoDB databases.",
-      "Implemented responsive UI with React and Tailwind CSS.",
-      "Collaborated with cross-functional teams in Agile development.",
-    ],
-  },
+  company: "Ready Tech Solutions",
+  role: "Senior MERN Stack Developer",
+  duration: "Sep 2025 – Present",
+  type: "Full-Time",
+  color: "from-cyan-500 via-blue-600 to-indigo-600",
+  achievements: [
+    "Architected and developed the ReadyTech Growth Suite, an enterprise CRM & ERP SaaS platform using React.js, Node.js, Express.js and MongoDB.",
+    "Designed and implemented business modules including CRM, Sales, Leads, Clients, Invoices, Inventory, Products, Purchase, HR and Financial Management.",
+    "Built AI-powered business features including intelligent automation, business insights, AI assistant integration and workflow optimization.",
+    "Developed Revenue Forecasting, Financial Analytics and executive dashboards for real-time business reporting and decision support.",
+    "Implemented secure JWT authentication, role-based access control (RBAC), REST APIs and scalable backend architecture.",
+    "Optimized application performance, reusable component architecture and responsive UI for enterprise-scale applications.",
+    "Deployed production-ready applications using Vercel, Netlify and modern CI/CD workflows while collaborating in Agile development."
+  ]
+},
+ {
+  company: "Delta ITech Solutions",
+  role: "Full Stack MERN Developer",
+  duration: "2023 – 2025",
+  type: "Full-Time",
+  color: "from-purple-500 via-pink-500 to-rose-500",
+  achievements: [
+    "Developed responsive full-stack web applications using React.js, Node.js, Express.js and MongoDB.",
+    "Designed RESTful APIs, authentication systems and database architecture for scalable applications.",
+    "Collaborated with UI/UX designers and cross-functional teams to deliver production-ready business solutions.",
+    "Built reusable React components, optimized frontend performance and improved overall user experience.",
+    "Maintained application quality using Git, GitHub, Postman and Agile software development practices."
+  ]
+}
 ];
 
 export default function Experience() {
@@ -66,10 +69,10 @@ export default function Experience() {
           </h2>
 
           <p className="max-w-3xl mx-auto mt-5 leading-8 text-slate-400">
-            Building enterprise-grade business applications using modern MERN
-            technologies with a strong focus on scalable architecture,
-            performance and user experience.
-          </p>
+Experienced in designing and developing enterprise-grade CRM, ERP and AI-powered SaaS platforms using the MERN Stack. 
+Passionate about scalable architecture, intelligent automation, business analytics, 
+modern UI development and delivering high-performance software solutions.
+</p>
         </motion.div>
 
         {/* Timeline */}
@@ -94,7 +97,7 @@ export default function Experience() {
               >
                 {/* Timeline Dot */}
 
-                <div className="absolute z-20 w-5 h-5 border-4 rounded-full left-6 top-10 border-slate-950 bg-cyan-400 lg:left-1/2 lg:-translate-x-1/2" />
+                <div className="z-20 w-5 h-5 border-4 rounded-full border-slate-950 bg-cyan-400 lg:left-1/2 lg:-translate-x-1/2" />
 
                 <div className="ml-16 lg:ml-0 lg:w-[47%]">
                   <div className="p-8 transition border rounded-3xl border-white/10 bg-white/5 backdrop-blur-xl hover:border-cyan-400">
@@ -108,7 +111,7 @@ export default function Experience() {
                       {job.role}
                     </h3>
 
-                    <h4 className="mt-2 text-xl font-semibold text-cyan-300">
+                    <h4 className="mt-2 text-xl font-semibold text-cyan-300"> 
                       {job.company}
                     </h4>
 
@@ -152,6 +155,27 @@ export default function Experience() {
           </div>
         </div>
 
+<div className="flex flex-wrap justify-center gap-3 mt-8">
+  {[
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Tailwind CSS",
+    "Claude AI",
+    "REST API",
+    "JWT",
+    "Vercel",
+  ].map((tech) => (
+    <span
+      key={tech}
+      className="px-4 py-2 text-xs font-medium transition-all duration-300 border rounded-full bg-cyan-500/10 border-cyan-400/20 text-cyan-300 hover:bg-cyan-500/20 hover:border-cyan-400 hover:-translate-y-1"
+    >
+      {tech}
+    </span>
+  ))}
+</div>
+
         {/* Bottom Summary */}
 
         <motion.div
@@ -161,10 +185,10 @@ export default function Experience() {
           className="p-10 mt-24 border rounded-3xl border-indigo-500/20 bg-gradient-to-r from-indigo-600/20 via-slate-900 to-cyan-600/20"
         >
           <div className="grid gap-8 text-center md:grid-cols-4">
-            <Stat number="3+" label="Years Experience" />
-            <Stat number="15+" label="Enterprise Modules" />
-            <Stat number="20+" label="REST APIs" />
-            <Stat number="100%" label="Responsive UI" />
+            <Stat number="CRM" label="Business Solutions" />
+<Stat number="ERP" label="Enterprise Systems" />
+<Stat number="AI" label="SaaS Integration" />
+<Stat number="24/7" label="Continuous Learning" />
           </div>
         </motion.div>
       </div>
@@ -172,11 +196,23 @@ export default function Experience() {
   );
 }
 
+
 function Stat({ number, label }) {
   return (
-    <div>
-      <h3 className="text-5xl font-black text-cyan-400">{number}</h3>
-      <p className="mt-3 text-slate-400">{label}</p>
-    </div>
+    <motion.div
+      whileHover={{ y: -5 }}
+      transition={{ duration: 0.25 }}
+      className="px-5 py-5 text-center border group rounded-2xl border-white/10 bg-white/5 backdrop-blur-xl hover:border-cyan-400/30 hover:bg-white/10"
+    >
+      <h3 className="text-3xl font-black text-cyan-400">
+        {number}
+      </h3>
+
+      <div className="w-8 h-[2px] mx-auto mt-2 rounded-full bg-cyan-400" />
+
+      <p className="mt-3 text-xs font-medium tracking-[0.15em] uppercase text-slate-400">
+        {label}
+      </p>
+    </motion.div>
   );
 }

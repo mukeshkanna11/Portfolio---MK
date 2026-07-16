@@ -172,7 +172,7 @@ export default function GithubSection() {
           </p>
 
           <a
-            href="https://github.com/yourusername"
+            href="https://github.com/mukeshkanna11"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-3 px-8 py-4 mt-8 font-semibold text-white transition rounded-xl bg-gradient-to-r from-indigo-600 to-cyan-500 hover:scale-105"

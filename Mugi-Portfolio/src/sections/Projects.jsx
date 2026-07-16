@@ -211,17 +211,26 @@ className="relative group"
 
 <div
 className="
+relative
+flex
+flex-col
+w-full
 h-full
 p-8
-rounded-[2rem]
+overflow-hidden
+rounded-[30px]
 border
 border-white/10
-bg-white/5
-backdrop-blur-xl
+bg-gradient-to-br
+from-white/10
+via-white/5
+to-transparent
+backdrop-blur-2xl
+transition-all
+duration-500
 hover:-translate-y-3
 hover:border-cyan-400/40
-transition
-duration-500
+hover:shadow-[0_20px_80px_rgba(34,211,238,0.15)]
 "
 >
 
@@ -303,9 +312,7 @@ className="px-3 py-1 text-xs border rounded-full border-white/10 bg-white/5 text
 
 
 
-<div
-className="flex gap-4 mt-8 "
->
+<div className="flex gap-4 pt-8 mt-auto">
 
 
 <a
